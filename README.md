@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi 👋, I'm Sachin Kesharwani</h1>
 
 <h3 align="center">BCA Student | MERN Stack Developer | Python & AI Enthusiast</h3>
@@ -22,6 +21,16 @@
 - 🐍 Exploring Python and Artificial Intelligence
 - 🚀 Building practical projects and improving my coding skills
 - 🎯 Goal: Become a skilled Software Developer
+
+---
+
+## 🌐 My Portfolio
+
+<p align="center">
+  <a href="https://sachinkesharwani503-wq.github.io/sachin-portfolio/">
+    <img src="https://img.shields.io/badge/🚀_Visit_My_Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
 
 ---
 
